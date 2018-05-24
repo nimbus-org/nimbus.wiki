@@ -17,3 +17,7 @@ XMLの定義ファイルによって、ホスティングするサービスを�
 ## FAQ
 
 [こちら](https://osdn.net/projects/nimbus/wiki/FAQ "FAQ")
+
+## その他
+
+デプロイ方法
